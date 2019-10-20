@@ -1,1 +1,0 @@
-Kažkas parašyta apačioje.
